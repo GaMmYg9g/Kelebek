@@ -194,7 +194,7 @@ window.PRODUCTS_ALIMENTOS = [
     descripcion: '',
     precio: 1150,
     imagen: 'img/latLechEvap.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Alimentos'
   },
   {
