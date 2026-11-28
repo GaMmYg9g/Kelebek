@@ -167,7 +167,7 @@ window.PRODUCTS_BEBIDAS = [
     descripcion: '2 litros',
     precio: 1500,
     imagen: 'img/limon2L.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Bebidas'
   },
 ];
