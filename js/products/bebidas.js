@@ -5,7 +5,7 @@ window.PRODUCTS_BEBIDAS = [
     descripcion: '',
     precio: 3000,
     imagen: 'img/cafeExp.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Bebidas'
   },
   {
@@ -23,7 +23,7 @@ window.PRODUCTS_BEBIDAS = [
     descripcion: '',
     precio: 1000,
     imagen: 'img/doralWis.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Bebidas'
   },
   {
