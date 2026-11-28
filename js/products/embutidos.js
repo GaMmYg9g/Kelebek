@@ -3,7 +3,7 @@ window.PRODUCTS_EMBUTIDOS = [
     id: 'emb-001',
     nombre: 'Atún',
     descripcion: '',
-    precio: 850,
+    precio: 900,
     imagen: 'img/latAtun.jpg',
     estado: 'disponible',
     categoria: 'Embutidos y Cárnicos'
@@ -12,7 +12,7 @@ window.PRODUCTS_EMBUTIDOS = [
     id: 'emb-002',
     nombre: 'Mortadella en lata',
     descripcion: '',
-    precio: 1000,
+    precio: 1200,
     imagen: 'img/latMortadell.jpg',
     estado: 'disponible',
     categoria: 'Embutidos y Cárnicos'
@@ -38,8 +38,8 @@ window.PRODUCTS_EMBUTIDOS = [
   {
     id: 'emb-005',
     nombre: 'Paquete de Pollo',
-    descripcion: '',
-    precio: 4250,
+    descripcion: 'Paquete de 2Kg',
+    precio: 4600,
     imagen: 'img/pollo.jpg',
     estado: 'disponible',
     categoria: 'Embutidos y Cárnicos'
