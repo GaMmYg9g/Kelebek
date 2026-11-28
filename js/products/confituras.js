@@ -138,9 +138,9 @@ window.PRODUCTS_CONFITURAS = [
     id: 'conf-016',
     nombre: 'Leche condensada',
     descripcion: '',
-    precio: 900,
+    precio: 1100,
     imagen: 'img/latLechCond.jpg',
-    estado: 'agotado',
+    estado: 'disponible',
     categoria: 'Snacks y Confituras'
   },
   {
