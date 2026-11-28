@@ -39,7 +39,7 @@ window.PRODUCTS_CONFITURAS = [
     id: 'conf-005',
     nombre: 'Galleta de sal',
     descripcion: '',
-    precio: 360,
+    precio: 380,
     imagen: 'img/galletaMante.jpg',
     estado: 'disponible',
     categoria: 'Snacks y Confituras'
@@ -93,7 +93,7 @@ window.PRODUCTS_CONFITURAS = [
     id: 'conf-011',
     nombre: 'Nuty Cream',
     descripcion: '',
-    precio: 950,
+    precio: 400,
     imagen: 'img/nutella.jpg', // Se parece
     estado: 'disponible',
     categoria: 'Snacks y Confituras'
@@ -111,7 +111,7 @@ window.PRODUCTS_CONFITURAS = [
     id: 'conf-013',
     nombre: 'Marranetas',
     descripcion: '',
-    precio: 300,
+    precio: 380,
     imagen: 'img/marranetas.jpg',
     estado: 'disponible',
     categoria: 'Snacks y Confituras'
