@@ -3,7 +3,7 @@ window.PRODUCTS_ALIMENTOS = [
     id: 'alim-001',
     nombre: 'Aceite',
     descripcion: 'Pomo de Aceite de 900ml',
-    precio: 2800,
+    precio: 2900,
     imagen: 'img/aceite.jpg',
     estado: 'disponible',
     categoria: 'Alimentos'
@@ -12,7 +12,7 @@ window.PRODUCTS_ALIMENTOS = [
     id: 'alim-002',
     nombre: 'Arroz',
     descripcion: 'Bolsa de Arroz de 1Kg',
-    precio: 1100,
+    precio: 1250,
     imagen: 'img/arroz1.jpg',
     estado: 'disponible',
     categoria: 'Alimentos'
@@ -48,7 +48,7 @@ window.PRODUCTS_ALIMENTOS = [
     id: 'alim-006',
     nombre: 'Mayonesa',
     descripcion: '',
-    precio: 1000,
+    precio: 1100,
     imagen: 'img/mayonesa.jpg',
     estado: 'disponible',
     categoria: 'Alimentos'
@@ -66,7 +66,7 @@ window.PRODUCTS_ALIMENTOS = [
     id: 'alim-008',
     nombre: 'Sal',
     descripcion: '',
-    precio: 700,
+    precio: 750,
     imagen: 'img/sal.jpg',
     estado: 'disponible',
     categoria: 'Alimentos'
@@ -120,7 +120,7 @@ window.PRODUCTS_ALIMENTOS = [
     id: 'alim-014',
     nombre: 'Spaguetis',
     descripcion: '',
-    precio: 700,
+    precio: 1000,
     imagen: 'img/spagh500.jpg',
     estado: 'agotado',
     categoria: 'Alimentos'
@@ -174,7 +174,7 @@ window.PRODUCTS_ALIMENTOS = [
     id: 'alim-020',
     nombre: 'Papas prefritas',
     descripcion: '',
-    precio: 2200,
+    precio: 2400,
     imagen: 'img/papaPref.jpg',
     estado: 'disponible',
     categoria: 'Alimentos'
@@ -210,7 +210,7 @@ window.PRODUCTS_ALIMENTOS = [
     id: 'alim-024',
     nombre: 'Cartón de Huevo',
     descripcion: '',
-    precio: 3700,
+    precio: 4000,
     imagen: 'img/huevoCart.jpg',
     estado: 'disponible',
     categoria: 'Alimentos'
@@ -219,7 +219,7 @@ window.PRODUCTS_ALIMENTOS = [
     id: 'alim-025',
     nombre: 'Huevo',
     descripcion: 'Por Unidad',
-    precio: 130,
+    precio: 140,
     imagen: 'img/huevoCart.jpg',
     estado: 'disponible',
     categoria: 'Alimentos'
@@ -237,7 +237,7 @@ window.PRODUCTS_ALIMENTOS = [
     id: 'alim-027',
     nombre: 'Margarina Mesa',
     descripcion: '',
-    precio: 650,
+    precio: 750,
     imagen: 'img/margarina.jpg',
     estado: 'disponible',
     categoria: 'Alimentos'
