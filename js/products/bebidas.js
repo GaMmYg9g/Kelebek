@@ -30,7 +30,7 @@ window.PRODUCTS_BEBIDAS = [
     id: 'beb-004',
     nombre: 'Chanceller',
     descripcion: '',
-    precio: 3500,
+    precio: 4000,
     imagen: 'img/chanceller.jpg',
     estado: 'disponible',
     categoria: 'Bebidas'
@@ -39,7 +39,7 @@ window.PRODUCTS_BEBIDAS = [
     id: 'beb-005',
     nombre: 'Cream de Vie',
     descripcion: '',
-    precio: 1650,
+    precio: 1700,
     imagen: 'img/cremVieR.jpg',
     estado: 'disponible',
     categoria: 'Bebidas'
@@ -48,7 +48,7 @@ window.PRODUCTS_BEBIDAS = [
     id: 'beb-006',
     nombre: 'Cream de Vie',
     descripcion: '',
-    precio: 1950,
+    precio: 2000,
     imagen: 'img/cremVieA.jpg',
     estado: 'disponible',
     categoria: 'Bebidas'
@@ -156,7 +156,7 @@ window.PRODUCTS_BEBIDAS = [
     id: 'beb-018',
     nombre: 'Ron Criollo',
     descripcion: '',
-    precio: 2150,
+    precio: 2300,
     imagen: 'img/ronCriollo.jpg',
     estado: 'disponible',
     categoria: 'Bebidas'
