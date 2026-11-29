@@ -32,7 +32,7 @@ window.PRODUCTS_LIMPIEZA = [
     descripcion: 'Detergente Multiusos',
     precio: 700,
     imagen: 'img/detergBibo.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Limpieza del Hogar'
   },
   {
@@ -41,7 +41,7 @@ window.PRODUCTS_LIMPIEZA = [
     descripcion: '',
     precio: 1300,
     imagen: 'img/detergYamy.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Limpieza del Hogar'
   },
   {
@@ -50,7 +50,7 @@ window.PRODUCTS_LIMPIEZA = [
     descripcion: '',
     precio: 4200,
     imagen: 'img/limpiaSuperf.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Limpieza del Hogar'
   },
 ];
