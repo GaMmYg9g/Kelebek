@@ -33,7 +33,7 @@ window.PRODUCTS_ASEO = [
     descripcion: 'Jugo de Champú y Acondicionador',
     precio: 3500,
     imagen: 'img/keratinaClass.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Aseo Personal'
   },  
   {
@@ -69,7 +69,7 @@ window.PRODUCTS_ASEO = [
     descripcion: 'Por unidad',
     precio: 220,
     imagen: 'img/papelH10.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Aseo Personal'
   },
   {
