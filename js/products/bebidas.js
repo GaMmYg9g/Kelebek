@@ -59,7 +59,7 @@ window.PRODUCTS_BEBIDAS = [
     descripcion: '',
     precio: 700,
     imagen: 'img/malta.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Bebidas'
   },
   {
@@ -77,7 +77,7 @@ window.PRODUCTS_BEBIDAS = [
     descripcion: '',
     precio: 700,
     imagen: 'img/landerB.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Bebidas'
   },
   {
@@ -122,7 +122,7 @@ window.PRODUCTS_BEBIDAS = [
     descripcion: 'Lata de jugo',
     precio: 600,
     imagen: 'img/jugoLata.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Bebidas'
   },
   {
@@ -140,7 +140,7 @@ window.PRODUCTS_BEBIDAS = [
     descripcion: '',
     precio: 1900,
     imagen: 'img/milner.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Bebidas'
   },
   {
@@ -149,7 +149,7 @@ window.PRODUCTS_BEBIDAS = [
     descripcion: '',
     precio: 800,
     imagen: 'img/energizante.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Bebidas'
   },
   {
