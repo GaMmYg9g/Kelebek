@@ -41,7 +41,7 @@ window.PRODUCTS_ALIMENTOS = [
     descripcion: '',
     precio: 1000,
     imagen: 'img/frijoles.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Alimentos'
   },
   {
@@ -59,7 +59,7 @@ window.PRODUCTS_ALIMENTOS = [
     descripcion: '',
     precio: 1750,
     imagen: 'img/pastaAjo.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Alimentos'
   },
   {
@@ -131,7 +131,7 @@ window.PRODUCTS_ALIMENTOS = [
     descripcion: '',
     precio: 450,
     imagen: 'img/vinagreClaro.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Alimentos'
   },
   {
@@ -167,7 +167,7 @@ window.PRODUCTS_ALIMENTOS = [
     descripcion: '',
     precio: 850,
     imagen: 'img/codito.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Alimentos'
   },
   {
@@ -230,7 +230,7 @@ window.PRODUCTS_ALIMENTOS = [
     descripcion: '',
     precio: 650,
     imagen: 'img/adorita.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Alimentos'
   },
   {
