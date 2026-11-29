@@ -32,7 +32,7 @@ window.PRODUCTS_HOGAR = [
     descripcion: '',
     precio: 17500,
     imagen: 'img/decakila.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Hogar y Cocina'
   },
   {
@@ -59,7 +59,7 @@ window.PRODUCTS_HOGAR = [
     descripcion: '',
     precio: 40000,
     imagen: 'img/ollaReyon.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Hogar y Cocina'
   },
   {
