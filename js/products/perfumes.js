@@ -50,7 +50,7 @@ window.PRODUCTS_PERFUMES = [
     descripcion: '',
     precio: 3000,
     imagen: 'img/fragVV.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Perfumería'
   },
   {
@@ -122,7 +122,7 @@ window.PRODUCTS_PERFUMES = [
     descripcion: '',
     precio: 18000,
     imagen: 'img/bolso.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Perfumería'
   },
   {
@@ -131,7 +131,7 @@ window.PRODUCTS_PERFUMES = [
     descripcion: '',
     precio: 3300,
     imagen: 'img/perfGreen.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Perfumería'
   },
   {
@@ -140,7 +140,7 @@ window.PRODUCTS_PERFUMES = [
     descripcion: '',
     precio: 3300,
     imagen: 'img/perfAmore.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Perfumería'
   },
   {
@@ -149,7 +149,7 @@ window.PRODUCTS_PERFUMES = [
     descripcion: '',
     precio: 3300,
     imagen: 'img/perfDubai.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Perfumería'
   },
   {
@@ -158,7 +158,7 @@ window.PRODUCTS_PERFUMES = [
     descripcion: '',
     precio: 3300,
     imagen: 'img/perfCommander.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Perfumería'
   },
 ];
