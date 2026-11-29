@@ -5,7 +5,7 @@ window.PRODUCTS_CONFITURAS = [
     descripcion: '',
     precio: 50,
     imagen: 'img/carameloLeche.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Snacks y Confituras'
   },
   {
@@ -50,7 +50,7 @@ window.PRODUCTS_CONFITURAS = [
     descripcion: '',
     precio: 380,
     imagen: 'img/pilarChoco.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Snacks y Confituras'
   },
   {
@@ -59,7 +59,7 @@ window.PRODUCTS_CONFITURAS = [
     descripcion: '',
     precio: 130,
     imagen: 'img/saltinas.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Snacks y Confituras'
   },
   {
@@ -131,7 +131,7 @@ window.PRODUCTS_CONFITURAS = [
     descripcion: '',
     precio: 500,
     imagen: 'img/potatoChips.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Snacks y Confituras'
   },
   {
