@@ -149,7 +149,7 @@ window.PRODUCTS_CONFITURAS = [
     descripcion: '',
     precio: 100,
     imagen: 'img/luckyCup.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Snacks y Confituras'
   },
   {
@@ -158,7 +158,7 @@ window.PRODUCTS_CONFITURAS = [
     descripcion: '',
     precio: 200,
     imagen: 'img/iceKiss.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Snacks y Confituras'
   },
   {
@@ -167,7 +167,7 @@ window.PRODUCTS_CONFITURAS = [
     descripcion: '',
     precio: 80,
     imagen: 'img/truenoPop.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Snacks y Confituras'
   },
   {
@@ -176,7 +176,7 @@ window.PRODUCTS_CONFITURAS = [
     descripcion: '',
     precio: 500,
     imagen: 'img/palitoLech.jpg',
-    estado: 'disponible',
+    estado: 'agotado',
     categoria: 'Snacks y Confituras'
   },
   {
