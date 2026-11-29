@@ -82,10 +82,10 @@ window.PRODUCTS_CONFITURAS = [
   },
   {
     id: 'conf-010',
-    nombre: 'Nutela Rsyan',
+    nombre: 'Nutela Rayan',
     descripcion: '',
-    precio: 1000,
-    imagen: 'img/nutella.jpg',//separar
+    precio: 1100,
+    imagen: 'img/nutellaR.jpg',//separar
     estado: 'disponible',
     categoria: 'Snacks y Confituras'
   },
