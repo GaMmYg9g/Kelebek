@@ -135,7 +135,7 @@ window.PRODUCTS_PERFUMES = [
     categoria: 'Perfumería'
   },
   {
-    id: 'perf-016',
+    id: 'perf-017',
     nombre: 'Perfume Amore',
     descripcion: '',
     precio: 3300,
@@ -144,7 +144,7 @@ window.PRODUCTS_PERFUMES = [
     categoria: 'Perfumería'
   },
   {
-    id: 'perf-016',
+    id: 'perf-018',
     nombre: 'Perfume Fine Trend',
     descripcion: '',
     precio: 3300,
@@ -153,12 +153,183 @@ window.PRODUCTS_PERFUMES = [
     categoria: 'Perfumería'
   },
   {
-    id: 'perf-016',
+    id: 'perf-019',
     nombre: 'Perfume Commander',
     descripcion: '',
     precio: 3300,
     imagen: 'img/perfCommander.jpg',
     estado: 'agotado',
+    categoria: 'Perfumería'
+  },
+  {
+    id: 'perf-020',
+    nombre: 'Bolso',
+    descripcion: '',
+    precio: 11500,
+    imagen: 'img/bolso6.jpg',
+    estado: 'disponible',
+    categoria: 'Perfumería'
+  },
+  {
+    id: 'perf-021',
+    nombre: 'Bolso',
+    descripcion: '',
+    precio: 11500,
+    imagen: 'img/bolso4.jpg',
+    estado: 'disponible',
+    categoria: 'Perfumería'
+  },
+  {
+    id: 'perf-022',
+    nombre: 'Bolso',
+    descripcion: '',
+    precio: 11500,
+    imagen: 'img/bolso5.jpg',
+    estado: 'disponible',
+    categoria: 'Perfumería'
+  },
+  {
+    id: 'perf-023',
+    nombre: 'Bolso',
+    descripcion: '',
+    precio: 11500,
+    imagen: 'img/bolso3.jpg',
+    estado: 'disponible',
+    categoria: 'Perfumería'
+  },
+  {
+    id: 'perf-024',
+    nombre: 'Bolso',
+    descripcion: '',
+    precio: 11500,
+    imagen: 'img/bolso2.jpg',
+    estado: 'disponible',
+    categoria: 'Perfumería'
+  },
+  {
+    id: 'perf-025',
+    nombre: 'Bolso',
+    descripcion: '',
+    precio: 11500,
+    imagen: 'img/bolso1.jpg',
+    estado: 'disponible',
+    categoria: 'Perfumería'
+  },
+  {
+    id: 'perf-026',
+    nombre: 'Cartera',
+    descripcion: '',
+    precio: 20000,
+    imagen: 'img/carter.jpg',
+    estado: 'disponible',
+    categoria: 'Perfumería'
+  },
+  {
+    id: 'perf-026',
+    nombre: 'Cartera',
+    descripcion: '',
+    precio: 11500,
+    imagen: 'img/carter2.jpg',
+    estado: 'disponible',
+    categoria: 'Perfumería'
+  },
+  {
+    id: 'perf-027',
+    nombre: 'Complice',
+    descripcion: '',
+    precio: 6200,
+    imagen: 'img/complicePerf.jpg',
+    estado: 'disponible',
+    categoria: 'Perfumería'
+  },
+  {
+    id: 'perf-028',
+    nombre: 'Men',
+    descripcion: '',
+    precio: 6700,
+    imagen: 'img/menPerf.jpg',
+    estado: 'disponible',
+    categoria: 'Perfumería'
+  },
+  {
+    id: 'perf-029',
+    nombre: 'Blue Marlin',
+    descripcion: '',
+    precio: 6700,
+    imagen: 'img/blueMarlinPerf.jpg',
+    estado: 'disponible',
+    categoria: 'Perfumería'
+  },
+  {
+    id: 'perf-030',
+    nombre: 'Gamerata',
+    descripcion: '',
+    precio: 8000,
+    imagen: 'img/gamerataPerf.jpg',
+    estado: 'disponible',
+    categoria: 'Perfumería'
+  },
+  {
+    id: 'perf-031',
+    nombre: 'Impacto',
+    descripcion: '',
+    precio: 8200,
+    imagen: 'img/impactoPerf.jpg',
+    estado: 'disponible',
+    categoria: 'Perfumería'
+  },
+  {
+    id: 'perf-032',
+    nombre: 'Carteras',
+    descripcion: '',
+    precio: 4800,
+    imagen: 'img/carteras.jpg',
+    estado: 'disponible',
+    categoria: 'Perfumería'
+  },
+  {
+    id: 'perf-033',
+    nombre: 'Carteras',
+    descripcion: '',
+    precio: 3000,
+    imagen: 'img/carteritas.jpg',
+    estado: 'disponible',
+    categoria: 'Perfumería'
+  },
+  {
+    id: 'perf-034',
+    nombre: 'Cadenas',
+    descripcion: '',
+    precio: 5000,
+    imagen: 'img/cadenas.jpg',
+    estado: 'disponible',
+    categoria: 'Perfumería'
+  },
+  {
+    id: 'perf-035',
+    nombre: 'Aretes',
+    descripcion: '',
+    precio: 2500,
+    imagen: 'img/aretes.jpg',
+    estado: 'disponible',
+    categoria: 'Perfumería'
+  },
+  {
+    id: 'perf-036',
+    nombre: 'Argollas',
+    descripcion: '',
+    precio: 3000,
+    imagen: 'img/argolla.jpg',
+    estado: 'disponible',
+    categoria: 'Perfumería'
+  },
+  {
+    id: 'perf-037',
+    nombre: 'Lapiz de Ojos',
+    descripcion: '',
+    precio: 500,
+    imagen: 'img/lapizOjo.jpg',
+    estado: 'disponible',
     categoria: 'Perfumería'
   },
 ];
