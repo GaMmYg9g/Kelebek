@@ -206,4 +206,67 @@ window.PRODUCTS_CONFITURAS = [
     estado: 'disponible',
     categoria: 'Snacks y Confituras'
   },
+  {
+    id: 'conf-024',
+    nombre: 'XXL 98',
+    descripcion: '',
+    precio: 460,
+    imagen: 'img/xxl98.jpg',
+    estado: 'disponible',
+    categoria: 'Snacks y Confituras'
+  },
+  {
+    id: 'conf-025',
+    nombre: 'Wafers',
+    descripcion: '',
+    precio: 480,
+    imagen: 'img/waferPilar.jpg',
+    estado: 'disponible',
+    categoria: 'Snacks y Confituras'
+  },
+  {
+    id: 'conf-026',
+    nombre: 'Petit Beurre',
+    descripcion: '',
+    precio: 450,
+    imagen: 'img/petitBeurre.jpg',
+    estado: 'disponible',
+    categoria: 'Snacks y Confituras'
+  },
+  {
+    id: 'conf-027',
+    nombre: 'Meyveli kek',
+    descripcion: '',
+    precio: 250,
+    imagen: 'img/kassy.jpg',
+    estado: 'disponible',
+    categoria: 'Snacks y Confituras'
+  },
+  {
+    id: 'conf-028',
+    nombre: 'Caramelos Surtidos',
+    descripcion: '',
+    precio: 30,
+    imagen: 'img/caramNavid.jpg',
+    estado: 'disponible',
+    categoria: 'Snacks y Confituras'
+  },
+  {
+    id: 'conf-029',
+    nombre: 'Refresco Zuko',
+    descripcion: '',
+    precio: 400,
+    imagen: 'img/zuko.jpg',
+    estado: 'disponible',
+    categoria: 'Snacks y Confituras'
+  },
+  {
+    id: 'conf-030',
+    nombre: 'Potato chips',
+    descripcion: '',
+    precio: 380,
+    imagen: 'img/potatoChips2.jpg',
+    estado: 'disponible',
+    categoria: 'Snacks y Confituras'
+  },
 ];
