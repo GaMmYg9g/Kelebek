@@ -63,11 +63,20 @@ window.PRODUCTS_CALZADO = [
     categoria: 'Calzado'
   },
   {
-    id: 'calz-007',
+    id: 'calz-008',
     nombre: 'Chanclas Niño',
     descripcion: 'Número: 26 - 27',
     precio: 3500,
     imagen: 'img/chamclNiñoB.jpg',
+    estado: 'disponible',
+    categoria: 'Calzado'
+  },
+  {
+    id: 'calz-009',
+    nombre: 'Chancletas',
+    descripcion: '',
+    precio: 13000,
+    imagen: 'img/sandalias.jpg',
     estado: 'disponible',
     categoria: 'Calzado'
   },
