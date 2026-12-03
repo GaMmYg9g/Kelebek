@@ -44,4 +44,13 @@ window.PRODUCTS_ROPA = [
     estado: 'disponible',
     categoria: 'Ropa'
   },
+  {
+    id: 'ropa-006',
+    nombre: 'Corpiños',
+    descripcion: '',
+    precio: 2000,
+    imagen: 'img/corpiño.jpg',
+    estado: 'disponible',
+    categoria: 'Ropa'
+  },
 ];
