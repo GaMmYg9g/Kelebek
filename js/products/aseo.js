@@ -90,4 +90,22 @@ window.PRODUCTS_ASEO = [
     estado: 'disponible',
     categoria: 'Aseo Personal'
   },
+  {
+    id: 'aseo-011',
+    nombre: 'Desodorante',
+    descripcion: '',
+    precio: 1200,
+    imagen: 'img/desodoNat.jpg',
+    estado: 'disponible',
+    categoria: 'Aseo Personal'
+  },
+  {
+    id: 'aseo-012',
+    nombre: 'Toallitas Húmedas',
+    descripcion: '',
+    precio: 1150,
+    imagen: 'img/toallBeb.jpg',
+    estado: 'disponible',
+    categoria: 'Aseo Personal'
+  },  
 ];
