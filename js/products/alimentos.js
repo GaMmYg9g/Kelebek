@@ -278,4 +278,31 @@ window.PRODUCTS_ALIMENTOS = [
     estado: 'disponible',
     categoria: 'Alimentos'
   },
+  {
+    id: 'alim-032',
+    nombre: 'Puré de Tomates',
+    descripcion: '450g',
+    precio: 650,
+    imagen: 'img/pureTom.jpg',
+    estado: 'disponible',
+    categoria: 'Alimentos'
+  },
+  {
+    id: 'alim-033',
+    nombre: 'Garbanzos',
+    descripcion: '',
+    precio: 1350,
+    imagen: 'img/garbanzos.jpg',
+    estado: 'disponible',
+    categoria: 'Alimentos'
+  },
+  {
+    id: 'alim-034',
+    nombre: 'Fideos',
+    descripcion: '',
+    precio: 950,
+    imagen: 'img/fideosCortos.jpg',
+    estado: 'disponible',
+    categoria: 'Alimentos'
+  },
 ];
